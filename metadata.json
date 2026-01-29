@@ -1,0 +1,7 @@
+{
+  "name": "Andaman & Nicobar Tourist Guide",
+  "description": "A comprehensive travel guide for tourists visiting the Andaman & Nicobar Islands. Discover activities, transport schedules, essential services, and plan your perfect trip with an AI assistant.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
